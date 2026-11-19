@@ -1,3 +1,5 @@
+## AI Assistants
+
 Create an assistant that answers directly or gets help from one or more
 configured AI agents. AI Assistants supplies the runtime. You can display it
 on a page with [AI Chatbot](https://github.com/backdrop-contrib/ai_chatbot).
